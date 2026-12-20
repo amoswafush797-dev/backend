@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">B5G-Connect</string>
+    <string name="accessibility_service_label">B5G-Connect USSD Reader</string>
+    <string name="accessibility_service_description">Reads Sambaza subscription USSD popups, handles interactive confirmation prompts, and activates your subscription automatically.</string>
+</resources>
